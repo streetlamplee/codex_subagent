@@ -1,0 +1,7 @@
+model = "gpt-6.2-sol"          # 메인 오케스트레이터 모델 (설계/판단용)
+model_reasoning_effort = "high"
+
+[agents]
+enabled = true                 # 기본값 true
+max_threads = 6                # 동시 실행 서브에이전트 수
+max_depth = 1                  # 서브에이전트 중첩 깊이
